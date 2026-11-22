@@ -1,0 +1,32 @@
+# Data: only data/sample/ is committed
+data/*
+!data/sample/
+*.parquet
+!data/sample/*.parquet
+*.pgn
+*.zst
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+~$*.docx

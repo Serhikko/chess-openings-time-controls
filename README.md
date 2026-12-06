@@ -10,7 +10,8 @@ prediction of the game result beyond the players' ratings? The study uses 100,00
 
 | File or folder | What it holds |
 |---|---|
-| `chess_openings.ipynb` | the whole project in one notebook; it builds the dataset on the first run |
+| `chess_openings.ipynb` | the whole project in one notebook |
+| `data/games_clean.csv` | the dataset used in the paper, 100,000 games |
 | `data/cleaning_steps.csv` | how many games each cleaning rule removed |
 | `results/figures/`, `results/tables/` | the figures and tables used in the paper |
 | `requirements.txt` | the Python libraries and their versions |
@@ -36,12 +37,9 @@ On macOS or Linux the first two lines are `python3 -m venv .venv` and `source .v
 PowerShell refuses the second line, use the Command Prompt. Also on Windows, keep the repository in a folder with
 a short path (for example `C:\chess`), or `pip` can stop with a "long path" error.
 
-Open `chess_openings.ipynb` and choose Run All.
+Open `chess_openings.ipynb` and choose Run All. It takes about 2 to 4 minutes. The dataset is in the repository,
+so nothing has to be downloaded first. Only Part 5, the last part, needs an internet connection.
 
-The dataset is not stored in the repository. On the first run the notebook builds it from Hugging Face and saves
-it as `data/games_clean.csv` (100,000 games, about 15 MB). This needs an internet connection and takes about 4 to
-10 minutes, so the first run takes about 8 to 12 minutes in total. Later runs load the saved file and take about
-2 to 4 minutes. Part 5, the last part, reads from Hugging Face on every run.
-
-With duckdb 2.0.1 the notebook builds the same 100,000 games as in the paper, as long as the files on Hugging
-Face have not changed. It then prints `same games as in the paper: True`.
+If `data/games_clean.csv` is deleted, the notebook builds it again from Hugging Face, which takes about 4 to 10
+minutes. With duckdb 2.0.1, the rebuilt dataset is the same as the one in the repository, as long as the files on
+Hugging Face have not changed. The notebook then prints `same games as in the paper: True`.

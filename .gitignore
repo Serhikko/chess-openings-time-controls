@@ -1,6 +1,7 @@
-# only the table of cleaning steps is committed from data/;
-# the dataset (data/games_clean.csv) and data/raw/ are made by the notebook
+# only the dataset and the table of cleaning steps are committed from data/;
+# data/raw/ is made again by the notebook when the dataset is rebuilt
 data/*
+!data/games_clean.csv
 !data/cleaning_steps.csv
 *.parquet
 *.pgn

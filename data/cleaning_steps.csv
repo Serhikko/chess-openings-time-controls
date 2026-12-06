@@ -1,0 +1,9 @@
+rule,rows_left,rows_removed
+Raw games,309044,0
+1. Remove duplicate games,309044,0
+"2. Keep results 1-0, 0-1 and 1/2-1/2",309005,39
+"3. Drop missing ratings, ECO, Opening, TimeControl",308473,532
+4. Drop UltraBullet and correspondence games,305508,2965
+5. Drop games with a bot,303858,1650
+"6. Drop abandoned, unterminated, rules infraction",303526,332
+7. Balance to 25000 games per time control,100000,203526

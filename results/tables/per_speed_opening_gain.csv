@@ -1,0 +1,9 @@
+speed,model,log_loss_gain,gain_std,folds_where_opening_helped,accuracy_gain
+Bullet,Logistic Regression,-0.00039,0.00026,0,-0.001
+Bullet,Random Forest,0.00036,0.00084,2,0.0028
+Blitz,Logistic Regression,-0.00083,0.00052,0,-0.0016
+Blitz,Random Forest,0.00012,0.00091,2,-0.0018
+Rapid,Logistic Regression,-0.00041,0.00085,1,-0.0032
+Rapid,Random Forest,0.00031,0.0011,3,0.0013
+Classical,Logistic Regression,0.00066,0.00038,5,0.0015
+Classical,Random Forest,0.00014,0.00077,4,0.001

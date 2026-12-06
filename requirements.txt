@@ -1,8 +1,11 @@
-duckdb
-pandas
-pyarrow
-scikit-learn
-scipy
-matplotlib
-seaborn
-jupyter
+# Python 3.12 or newer (tested with 3.12 and 3.13).
+# duckdb must be 2.0.1: the random 5% of games kept when the dataset is built depends on the duckdb version,
+# and older versions can no longer read from Hugging Face (HTTP 403).
+duckdb==2.0.1
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1

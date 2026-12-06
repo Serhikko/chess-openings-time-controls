@@ -1,0 +1,14 @@
+experiment,model,train_accuracy,accuracy,macro_f1,log_loss
+none,Baseline,0.4965,0.4965,0.2212,0.8399
+E2 ratings,Logistic Regression,0.5364,0.5348,0.3536,0.824
+E2 ratings,Decision Tree,0.5371,0.5333,0.3423,0.8251
+E2 ratings,Random Forest,0.5486,0.5361,0.3513,0.8242
+E3 opening,Logistic Regression,0.4989,0.4938,0.2844,0.84
+E3 opening,Decision Tree,0.4989,0.4938,0.2844,0.8399
+E3 opening,Random Forest,0.4989,0.4938,0.2844,0.84
+E4 ratings + opening,Logistic Regression,0.5366,0.5346,0.3549,0.8242
+E4 ratings + opening,Decision Tree,0.5371,0.5333,0.3423,0.825
+E4 ratings + opening,Random Forest,0.5521,0.5358,0.3496,0.8244
+E5 ratings + opening + speed,Logistic Regression,0.5369,0.5352,0.3554,0.822
+E5 ratings + opening + speed,Decision Tree,0.5371,0.5333,0.3423,0.825
+E5 ratings + opening + speed,Random Forest,0.5528,0.5354,0.3505,0.8229

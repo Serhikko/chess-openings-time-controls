@@ -1,0 +1,118 @@
+experiment,model,actual,predicted,games
+none,Baseline,Black win,Black win,0
+none,Baseline,Black win,Draw,0
+none,Baseline,Black win,White win,9211
+none,Baseline,Draw,Black win,0
+none,Baseline,Draw,Draw,0
+none,Baseline,Draw,White win,859
+none,Baseline,White win,Black win,0
+none,Baseline,White win,Draw,0
+none,Baseline,White win,White win,9930
+E2 ratings,Logistic Regression,Black win,Black win,3530
+E2 ratings,Logistic Regression,Black win,Draw,0
+E2 ratings,Logistic Regression,Black win,White win,5681
+E2 ratings,Logistic Regression,Draw,Black win,293
+E2 ratings,Logistic Regression,Draw,Draw,0
+E2 ratings,Logistic Regression,Draw,White win,566
+E2 ratings,Logistic Regression,White win,Black win,2764
+E2 ratings,Logistic Regression,White win,Draw,0
+E2 ratings,Logistic Regression,White win,White win,7166
+E2 ratings,Decision Tree,Black win,Black win,2839
+E2 ratings,Decision Tree,Black win,Draw,0
+E2 ratings,Decision Tree,Black win,White win,6372
+E2 ratings,Decision Tree,Draw,Black win,239
+E2 ratings,Decision Tree,Draw,Draw,0
+E2 ratings,Decision Tree,Draw,White win,620
+E2 ratings,Decision Tree,White win,Black win,2104
+E2 ratings,Decision Tree,White win,Draw,0
+E2 ratings,Decision Tree,White win,White win,7826
+E2 ratings,Random Forest,Black win,Black win,3299
+E2 ratings,Random Forest,Black win,Draw,0
+E2 ratings,Random Forest,Black win,White win,5912
+E2 ratings,Random Forest,Draw,Black win,287
+E2 ratings,Random Forest,Draw,Draw,0
+E2 ratings,Random Forest,Draw,White win,572
+E2 ratings,Random Forest,White win,Black win,2507
+E2 ratings,Random Forest,White win,Draw,0
+E2 ratings,Random Forest,White win,White win,7423
+E3 opening,Logistic Regression,Black win,Black win,1347
+E3 opening,Logistic Regression,Black win,Draw,0
+E3 opening,Logistic Regression,Black win,White win,7864
+E3 opening,Logistic Regression,Draw,Black win,128
+E3 opening,Logistic Regression,Draw,Draw,0
+E3 opening,Logistic Regression,Draw,White win,731
+E3 opening,Logistic Regression,White win,Black win,1402
+E3 opening,Logistic Regression,White win,Draw,0
+E3 opening,Logistic Regression,White win,White win,8528
+E3 opening,Decision Tree,Black win,Black win,1347
+E3 opening,Decision Tree,Black win,Draw,0
+E3 opening,Decision Tree,Black win,White win,7864
+E3 opening,Decision Tree,Draw,Black win,128
+E3 opening,Decision Tree,Draw,Draw,0
+E3 opening,Decision Tree,Draw,White win,731
+E3 opening,Decision Tree,White win,Black win,1402
+E3 opening,Decision Tree,White win,Draw,0
+E3 opening,Decision Tree,White win,White win,8528
+E3 opening,Random Forest,Black win,Black win,1347
+E3 opening,Random Forest,Black win,Draw,0
+E3 opening,Random Forest,Black win,White win,7864
+E3 opening,Random Forest,Draw,Black win,128
+E3 opening,Random Forest,Draw,Draw,0
+E3 opening,Random Forest,Draw,White win,731
+E3 opening,Random Forest,White win,Black win,1402
+E3 opening,Random Forest,White win,Draw,0
+E3 opening,Random Forest,White win,White win,8528
+E4 ratings + opening,Logistic Regression,Black win,Black win,3646
+E4 ratings + opening,Logistic Regression,Black win,Draw,0
+E4 ratings + opening,Logistic Regression,Black win,White win,5565
+E4 ratings + opening,Logistic Regression,Draw,Black win,303
+E4 ratings + opening,Logistic Regression,Draw,Draw,0
+E4 ratings + opening,Logistic Regression,Draw,White win,556
+E4 ratings + opening,Logistic Regression,White win,Black win,2883
+E4 ratings + opening,Logistic Regression,White win,Draw,0
+E4 ratings + opening,Logistic Regression,White win,White win,7047
+E4 ratings + opening,Decision Tree,Black win,Black win,2839
+E4 ratings + opening,Decision Tree,Black win,Draw,0
+E4 ratings + opening,Decision Tree,Black win,White win,6372
+E4 ratings + opening,Decision Tree,Draw,Black win,239
+E4 ratings + opening,Decision Tree,Draw,Draw,0
+E4 ratings + opening,Decision Tree,Draw,White win,620
+E4 ratings + opening,Decision Tree,White win,Black win,2104
+E4 ratings + opening,Decision Tree,White win,Draw,0
+E4 ratings + opening,Decision Tree,White win,White win,7826
+E4 ratings + opening,Random Forest,Black win,Black win,3196
+E4 ratings + opening,Random Forest,Black win,Draw,0
+E4 ratings + opening,Random Forest,Black win,White win,6015
+E4 ratings + opening,Random Forest,Draw,Black win,268
+E4 ratings + opening,Random Forest,Draw,Draw,0
+E4 ratings + opening,Random Forest,Draw,White win,591
+E4 ratings + opening,Random Forest,White win,Black win,2410
+E4 ratings + opening,Random Forest,White win,Draw,0
+E4 ratings + opening,Random Forest,White win,White win,7520
+E5 ratings + opening + speed,Logistic Regression,Black win,Black win,3667
+E5 ratings + opening + speed,Logistic Regression,Black win,Draw,0
+E5 ratings + opening + speed,Logistic Regression,Black win,White win,5544
+E5 ratings + opening + speed,Logistic Regression,Draw,Black win,302
+E5 ratings + opening + speed,Logistic Regression,Draw,Draw,0
+E5 ratings + opening + speed,Logistic Regression,Draw,White win,557
+E5 ratings + opening + speed,Logistic Regression,White win,Black win,2894
+E5 ratings + opening + speed,Logistic Regression,White win,Draw,0
+E5 ratings + opening + speed,Logistic Regression,White win,White win,7036
+E5 ratings + opening + speed,Decision Tree,Black win,Black win,2839
+E5 ratings + opening + speed,Decision Tree,Black win,Draw,0
+E5 ratings + opening + speed,Decision Tree,Black win,White win,6372
+E5 ratings + opening + speed,Decision Tree,Draw,Black win,239
+E5 ratings + opening + speed,Decision Tree,Draw,Draw,0
+E5 ratings + opening + speed,Decision Tree,Draw,White win,620
+E5 ratings + opening + speed,Decision Tree,White win,Black win,2104
+E5 ratings + opening + speed,Decision Tree,White win,Draw,0
+E5 ratings + opening + speed,Decision Tree,White win,White win,7826
+E5 ratings + opening + speed,Random Forest,Black win,Black win,3270
+E5 ratings + opening + speed,Random Forest,Black win,Draw,0
+E5 ratings + opening + speed,Random Forest,Black win,White win,5941
+E5 ratings + opening + speed,Random Forest,Draw,Black win,262
+E5 ratings + opening + speed,Random Forest,Draw,Draw,0
+E5 ratings + opening + speed,Random Forest,Draw,White win,597
+E5 ratings + opening + speed,Random Forest,White win,Black win,2492
+E5 ratings + opening + speed,Random Forest,White win,Draw,0
+E5 ratings + opening + speed,Random Forest,White win,White win,7438

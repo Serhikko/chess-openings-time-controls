@@ -1,17 +1,21 @@
-# Data: only data/sample/ is committed
+# only the table of cleaning steps is committed from data/;
+# the dataset (data/games_clean.csv) and data/raw/ are made by the notebook
 data/*
-!data/sample/
+!data/cleaning_steps.csv
 *.parquet
-!data/sample/*.parquet
 *.pgn
 *.zst
 
-# Python
-__pycache__/
-*.pyc
+# Python and Jupyter
 .venv/
 venv/
+__pycache__/
+*.pyc
 .ipynb_checkpoints/
+
+# local settings
+.env
+.env.*
 
 # LaTeX build files
 *.aux
@@ -24,9 +28,9 @@ venv/
 *.fls
 *.fdb_latexmk
 
-# Editors / OS
+# editors and system files
 .vscode/
 .idea/
-Thumbs.db
 .DS_Store
-~$*.docx
+Thumbs.db
+~$*

@@ -1,0 +1,6 @@
+input,log_loss_rise,std
+Rating difference,0.0185,0.00069
+White's rating,0.00525,0.00042
+Black's rating,0.00517,0.0007
+Time control,0.00349,0.00041
+Opening family,0.00029,0.00026

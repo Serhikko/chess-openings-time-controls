@@ -1,0 +1,5 @@
+comparison,test_games,log_loss_gain,ci_low,ci_high
+E4 against E2: adding the opening,20000,-0.00015,-0.00049,0.00019
+"E5 against E2: H4, adding the opening and the time control",20000,0.00201,0.00112,0.00291
+E5 against E4: adding the time control,20000,0.00216,0.00134,0.00299
+ratings + time control against E2: the time control alone,20000,0.00212,0.0013,0.00293
